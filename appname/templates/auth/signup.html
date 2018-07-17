@@ -12,7 +12,7 @@
                     <img src="{{ url_for('static', filename='public/images/flags/us.svg') }}" class="h-6" alt="Tabler">
                     <h2> appname </h2>
                 </div>
-                <form role="form" class="card" action="{{ url_for('auth.signup') }}" method="post">
+                <form role="form" class="card" action="{{ url_for('auth.signup', invite_secret=invite_secret) }}" method="post">
 
                     <div class="card-body p-6">
                         <div class="card-title">Sign up for appname</div>
