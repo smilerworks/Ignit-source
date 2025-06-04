@@ -1,6 +1,5 @@
-[![Ignite](https://user-images.githubusercontent.com/882381/45938197-49cfb880-bf7c-11e8-91ea-94fffd9d054a.png)](https://github.com/sumukh/ignite)
 
-# Ignite for Flask [![Flask PyTest CI](https://github.com/Sumukh/Ignite/actions/workflows/flask-pytest.yml/badge.svg)](https://github.com/Sumukh/Ignite/actions/workflows/flask-pytest.yml)
+# Ignite for Flask [[Flask PyTest CI]](https://github.com/smilerworks/Ignite/actions/workflows/flask-pytest.yml)
 
 Ignite is a scaffold for starting new Flask applications. It takes care of the boilerplate code (like User Registration, OAuth, Teams, and Billing), allowing you to focus on building your application. Ignite is built upon best practices for modern Flask applications.
 
@@ -23,14 +22,7 @@ Ignite is a scaffold for starting new Flask applications. It takes care of the b
 | Tested on Windows 10, OSX, and Ubuntu | ✅                                           | Using Python 3                                                                             |
 | SaaS Recurring Billing                | 💲 (Requires purchasing a license to Ignite) | Team Billing, Usage Based Billing or Unlimited Plans                                       |
 | Commercial Usage                      | 💲 (License Required)                        | Commercial Usage requires a purchased license                                              |
-| Video Content                         | 💲                                           | Available as part of [the Fullstack Flask course](https://www.newline.co/fullstack-flask/) |
 
-## How to Buy
-
-| Store                  | Comes With                                                                                                                     | Price                                                                       |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------- |
-| Fullstack Flask Course | The Fullstack Flask Course & Book, hours of videos explaining how to build a SaaS in Flask, and a single license to Ignite Pro | [On Sale (for ~$199) at Newline »](https://www.newline.co/fullstack-flask/) |
-| Commercial License     | A license for usage on a single site                                                                                           | [($199) »](https://gumroad.com/l/xFvLo)                                     |
 
 ## Setup
 
@@ -109,45 +101,15 @@ Documentation is currently provided for installations on Dokku.
 | Admin                                   | ![Admin](documentation/screenshots/admin.png)           |
 | API Tokens                              | ![API](documentation/screenshots/api.png)               |
 | Delayed Jobs                            | ![Jobs](documentation/screenshots/jobs.png)             |
-| Emails                                  | ![Emails](documentation/screenshots/email.png)          |
 | File Uploads                            | ![Files](documentation/screenshots/file-uploads.png)    |
 | Stripe Customer Portal Integration      | ![Stripe](documentation/screenshots/stripe-console.png) |
 
-## License
-
-This is a commercial product. You may purchase a license for commercial use at [Ignite Website](https://ignite.sumukh.me)
-
-Here's a summary:
-
-| Features                                     | Ignite         | (License) Ignite Premium |
-| -------------------------------------------- | -------------- | ------------------------ | --- |
-| Cost                                         | Free           | $199 per site            |     |
-| Private Non Commercial Use                   | ✅             | ✅                       |
-| Commercial Use                               | No             | ✅                       |
-| Ability to remove "Powered by Ignite" footer | No             | ✅                       |
-| Video Tutorials                              | No             | ✅                       |
-| Re-license                                   | No             | Contact us               |
-| Support                                      | No             | No                       |
-| Warranty                                     | Provided As-is | Provided As-is           |
-| Refunds                                      | N/A            | 30 Day                   |
-
-You can purchase a license at the [Ignite Store](https://gumroad.com/l/xFvLo) or on [Newline as part of the Fullstack Flask course](https://www.newline.co/fullstack-flask/)
-
-For more detailed license information see LICENSE.md
 
 ## Credits
 
 Design elements from [tabler](https://github.com/tabler/tabler) & Bootstrap 4.
 
 Built off of [Flask Foundation](https://jackstouffer.github.io/Flask-Foundation/) and the [bootstrapy project](https://github.com/kirang89/bootstrapy)
-
-### Extra Reading
-
-Only building out an API using Flask?
-
-- Use [create-flask-api](https://github.com/Sumukh/create-flask-api)
-
-**Course: [Fullstack Flask: Build a SaaS using Python and Flask](https://www.newline.co/fullstack-flask/)**
 
 Best practices List:
 
